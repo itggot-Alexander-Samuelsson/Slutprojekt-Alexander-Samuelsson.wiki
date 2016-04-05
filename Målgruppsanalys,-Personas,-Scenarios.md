@@ -19,9 +19,16 @@ Personal kommer ha samma mål som elever men kommer också vilja rapportera prob
 
 Admins har mycket att göra och vill därför på ett enkelt sätt hantera ärenden. De vill alltså kunna uppdatera statusen på ärendet och kommunicera med ärendeshavanden inom några knapptryckningar. Eftersom de arbeta mycket med systemet vill de ha en ögonbehagande design. 
 
+**Konflikter mellan målen**
+En elev kan lämna in en dator eller ha ett problem som hen vill ha löst med en gång. Jocke och de andra som har mycket att göra har inte tid att lösa problemet med en gång. För att ändå göra eleven lite nöjd kan de däremot informera han om när de börjat jobba med hens problem. 
+
+Jocke vill att användarna ska läsa förslag på lösningar innan de skickar in ett ärende men eleverna orkar inte lösa. 
+
+Användarna skickar in för lite information om problemet. 
+
 # Personas
 **Eleven Elvis** 
-
+Elvis är en elev på It-Gymnasiet Göteborg. Han går i tvåan, är ganska bra på att använda datorer och läser nu kursen webbserverprogrammering 1. Elvis är väldigt ambitiös i skolan och är i stort behov av resurserna skolan ger han. 
 **Läraren Lena**
 
-**Medlem av the Gang Jocke**
+**Jocke från gänget**

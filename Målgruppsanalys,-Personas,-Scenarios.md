@@ -9,11 +9,13 @@ Användarna av detta system kommer vara elever och personal på It-Gymnasiet Gö
 Målgrupper:
 * Elever på ITG
 
-Elever kommer ha målet att enkelt och effektivt få hjälp med olika problem. De vill lätt kunna skicka in ett ärende och få uppdateringar på hur det går. De vill också lätt kunna beskriva sitt problem. Vissa elever kan också vara Trolls. De kan försöka hitta buggar och hacka sig in i systemet. 
 * Personal på ITG
 
-Personal kommer ha samma mål som elever men kommer också vilja rapportera problem för en elev. 
 * Jocke & the Gang / Admins
+
+Elever kommer ha målet att enkelt och effektivt få hjälp med olika problem. De vill lätt kunna skicka in ett ärende och få uppdateringar på hur det går. De vill också lätt kunna beskriva sitt problem. Vissa elever kan också vara Trolls. De kan försöka hitta buggar och hacka sig in i systemet. 
+
+Personal kommer ha samma mål som elever men kommer också vilja rapportera problem för en elev. 
 
 Admins vill på ett enkelt sätt hantera ärenden. De vill alltså kunna uppdatera statusen på ärendet och kommunicera med ärendeshavanden inom några knapptryckningar. Eftersom de arbeta mycket med systemet vill de ha en ögonbehagande design. 
 

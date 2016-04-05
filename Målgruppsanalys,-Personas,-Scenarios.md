@@ -17,5 +17,4 @@ Elever kommer ha målet att enkelt och effektivt få hjälp med olika problem. D
 
 Personal kommer ha samma mål som elever men kommer också vilja rapportera problem för en elev. 
 
-Admins vill på ett enkelt sätt hantera ärenden. De vill alltså kunna uppdatera statusen på ärendet och kommunicera med ärendeshavanden inom några knapptryckningar. Eftersom de arbeta mycket med systemet vill de ha en ögonbehagande design. 
-
+Admins har mycket att göra och vill därför på ett enkelt sätt hantera ärenden. De vill alltså kunna uppdatera statusen på ärendet och kommunicera med ärendeshavanden inom några knapptryckningar. Eftersom de arbeta mycket med systemet vill de ha en ögonbehagande design. 

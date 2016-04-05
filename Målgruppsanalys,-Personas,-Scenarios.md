@@ -8,6 +8,7 @@ Användarna av detta system kommer vara elever och personal på It-Gymnasiet Gö
 
 Målgrupper:
 * Elever och personal på ITG
+
 Elever och personal kommer ha målet att enkelt och effektivt få hjälp med olika problem. De lätt kunna skicka in en 
 * Admins 
 

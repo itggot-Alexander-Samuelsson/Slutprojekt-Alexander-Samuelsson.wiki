@@ -29,7 +29,7 @@ Användarna skickar in för lite information om problemet. Detta kan lösas med 
 # Personas
 **Eleven Elvis**  
 
-Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på Hisingen med sin familj bestående av Mamma, Pappa och två yngre bröder. Han har ca 60 minuters restid till skolan på grund av dåliga bussförbindelser. Elvis är full av självförtroende och vill studera till läkare i framtiden. Han är säker på att han kan få de höga betygen som krävs. 
+Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på Hisingen med sin familj bestående av Mamma, Pappa och två yngre bröder. Han har ca 60 minuters restid till skolan på grund av dåliga bussförbindelser. Elvis är full av självförtroende och vill studera till läkare i framtiden. Han är säker på att han kan nå de höga betygen som krävs. Han är därför väldigt studiemotiverad och i behov av sin skoldator och sitt skolkonto. Han är också väldigt aktiv inom Scouterna och lägger ner mycket av sin tid där. Mellan Scouterna och plugg får han inte mycket tid över och tycker inte om onödigt tidsspill. ![Elvis gillar inte att ta bilder på sig själv](https://s3.amazonaws.com/uifaces/faces/twitter/_everaldo/128.jpg)
 
 **Läraren Lena**
 

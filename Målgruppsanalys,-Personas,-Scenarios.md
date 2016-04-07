@@ -15,20 +15,22 @@ Målgrupper:
 
 Elever kommer ha målet att enkelt och effektivt få hjälp med olika problem. De vill lätt kunna skicka in ett ärende och få uppdateringar på hur det går. De vill också lätt kunna beskriva sitt problem. Vissa elever kan också vara Trolls. De kan försöka hitta buggar och hacka sig in i systemet. 
 
-Personal kommer ha samma mål som elever men kommer också vilja rapportera problem för en elev. 
+Personal kommer ha samma mål som elever men kommer också vilja rapportera problem för en elev. Alltså behövs ett system för att rapportera ett problem för någon annan. 
 
 Admins har mycket att göra och vill därför på ett enkelt sätt hantera ärenden. De vill alltså kunna uppdatera statusen på ärendet och kommunicera med ärendeshavanden inom några knapptryckningar. Eftersom de arbeta mycket med systemet vill de ha en ögonbehagande design. 
 
 **Konflikter mellan målen**
 En elev kan lämna in en dator eller ha ett problem som hen vill ha löst med en gång. Jocke och de andra som har mycket att göra har inte tid att lösa problemet med en gång. För att ändå göra eleven lite nöjd kan de däremot informera han om när de börjat jobba med hens problem. 
 
-Jocke vill att användarna ska läsa förslag på lösningar innan de skickar in ett ärende men eleverna orkar inte lösa. 
+Jocke vill att användare ska läsa förslag på lösningar innan de skickar in ett ärende men användare orkar inte läsa igenom allt. Detta kan lösas genom att ge förslag på lösningar som baseras på hur användaren har kategoriserat problemet och göra "förslag på lösningar sidan" lättnavigerad. 
 
-Användarna skickar in för lite information om problemet. 
+Användarna skickar in för lite information om problemet. Detta kan lösas med ett välbyggt formulär som uppmanar användaren till att ge så mycket information om problemet som möjligt. 
 
 # Personas
-**Eleven Elvis** 
-Elvis är en elev på It-Gymnasiet Göteborg. Han går i tvåan, är ganska bra på att använda datorer och läser nu kursen webbserverprogrammering 1. Elvis är väldigt ambitiös i skolan och är i stort behov av resurserna skolan ger han. 
+**Eleven Elvis**  
+
+Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på Hisingen med sin familj bestående av Mamma, Pappa och två yngre bröder. Han har ca 60 minuters restid till skolan på grund av dåliga bussförbindelser. Elvis är full av självförtroende och vill studera till läkare i framtiden. Han är säker på att han kan få de höga betygen som krävs. 
+
 **Läraren Lena**
 
 **Jocke från gänget**

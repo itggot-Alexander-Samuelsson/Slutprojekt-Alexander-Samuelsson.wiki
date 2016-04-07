@@ -29,8 +29,20 @@ Användarna skickar in för lite information om problemet. Detta kan lösas med 
 # Personas
 **Eleven Elvis**  
 
-Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på Hisingen med sin familj bestående av Mamma, Pappa och två yngre bröder. Han har ca 60 minuters restid till skolan på grund av dåliga bussförbindelser. Elvis är full av självförtroende och vill studera till läkare i framtiden. Han är säker på att han kan nå de höga betygen som krävs. Han är därför väldigt studiemotiverad och i behov av sin skoldator och sitt skolkonto. Han är också väldigt aktiv inom Scouterna och lägger ner mycket av sin tid där. Mellan Scouterna och plugg får han inte mycket tid över och tycker inte om onödigt tidsspill. ![Elvis gillar inte att ta bilder på sig själv](https://s3.amazonaws.com/uifaces/faces/twitter/_everaldo/128.jpg)
+Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på Hisingen med sin familj bestående av Mamma, Pappa och två yngre bröder. Han har ca 60 minuters restid till skolan på grund av dåliga bussförbindelser. Elvis är full av självförtroende och vill studera till läkare i framtiden. Han är säker på att han kan nå de höga betygen som krävs. Han är därför väldigt studiemotiverad och i behov av sin skoldator och sitt skolkonto. Han är också väldigt aktiv inom Scouterna och lägger ner mycket av sin tid där. Mellan Scouterna och plugg får han inte mycket tid över och tycker inte om onödigt tidsspill. Han är dock mycket duktig på datorer och kan navigera internet och datorprogram med enkelhet. När han har tid över löser han programmeringsproblem och utvecklar påhittade hemsidor. 
 
+(https://s3.amazonaws.com/uifaces/faces/twitter/vladarbatov/128.jpg)
+
+**Studenten Stina**
+
+Stina är en tjej som går i trean på IT-Gymnasiet Göteborg. Hon har precis flyttat hemifrån och har i slutet av månaden inte många kronor kvar. Hennes största dröm är att skapa sitt eget företag där hon arbetar som frilansdesigner. Hon jobbar hårt hela dagarna för att nå bra betyg och gör ofta designprototyper för kläder, hemsidor och byggnader. Hon trivs i skolan eftersom hon får ägna sig åt sina intressen men är lite besvärad av hur beroende hon är av sin dator. Hon är nämligen inte jättebra på att ta hand om den och har flera gånger lämnat in den för reparation och för support med diverse olika problem. För Stina är det viktigt att allt hon ser och gör är estetiskt tillfredsställande, allt från kläderna hon har på sig till färgerna på maten hon äter ska på något sätt matcha. 
+
+
+![](https://s3.amazonaws.com/uifaces/faces/twitter/nuraika/128.jpg)
 **Läraren Lena**
 
+Lena är en 55-årig kvinna som jobbar som lärare på IT-Gymnasiet Göteborg. Hon bor bekvämt nog i Landala, endast 10 minuters gång från sitt jobb. Hon bor tillsammans med sin man och har en son som nyligen flyttat ut. Lena älskar sitt jobb och brinner för att lära ut och se elever utvecklas. Hon har dock varit under mycket stress under senaste tiden på grund av äktenskapsproblem och har inte kunnat lägga ner lika mycket tid på sitt jobb som hon skulle vilja. Lena föddes på landet och hade under hela sin ungdom inte mycket kontakt med teknik. Hon har aldrig tyckt om datorer som hon tycker krånglar på helt ologiska sätt. Hennes jobb på IT-Gymnasiet har motiverat henne att implementera datorer i sitt utlärande vilket hon motvilligt insett gett goda resultat. Hon föredrar dock fortfarande penna och papper framför Word och brev framför E-mail. 
+
+![](https://s3.amazonaws.com/uifaces/faces/twitter/jamiecoulter89/128.jpg)
 **Jocke från gänget**
+

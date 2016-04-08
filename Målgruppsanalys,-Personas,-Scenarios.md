@@ -38,7 +38,7 @@ Elvis är en kille som går i tvåan på It-Gymnasiet Göteborg. Han bor på His
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/nuraika/128.jpg)
 
-Stina är en tjej som går i trean på IT-Gymnasiet Göteborg. Hon har precis flyttat hemifrån och har i slutet av månaden inte många kronor kvar. Hennes största dröm är att skapa sitt eget företag där hon arbetar som frilansdesigner. Hon jobbar hårt hela dagarna för att nå bra betyg och gör ofta designprototyper för kläder, hemsidor och byggnader. Hon trivs i skolan eftersom hon får ägna sig åt sina intressen men är lite besvärad av hur beroende hon är av sin dator. Hon är nämligen inte jättebra på att ta hand om den och har flera gånger lämnat in den för reparation och för support med diverse olika problem. För Stina är det viktigt att allt hon ser och gör är estetiskt tillfredsställande, allt från kläderna hon har på sig till färgerna på maten hon äter ska på något sätt matcha. 
+Stina är en tjej som går i trean på IT-Gymnasiet Göteborg. Hon har precis flyttat hemifrån och har i slutet av månaden inte många kronor kvar. Hennes största dröm är att skapa sitt eget företag där hon arbetar som frilansdesigner. Hon jobbar hårt hela dagarna för att nå bra betyg och gör ofta designprototyper för kläder, hemsidor och byggnader. Hon trivs i skolan eftersom hon får ägna sig åt sina intressen men är lite besvärad av hur beroende hon är av sin dator. Hon är nämligen inte jättebra på att ta hand om den och har flera gånger lämnat in den för reparation och för support med diverse olika problem. För Stina är det viktigt att allt hon ser och gör är estetiskt tillfredsställande, allt från kläderna hon har på sig till färgerna på maten hon äter ska på något sätt se väldesignat ut.  
 
 
 **Läraren Lena**
@@ -53,3 +53,25 @@ Lena är en 55-årig kvinna som jobbar som lärare på IT-Gymnasiet Göteborg. H
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/sauro/128.jpg)
 
 Adam är 30 år gammal och IT-Ansvarig på ITG Göteborg. Han bor i en två vid brunnsparken och lever livet. Hans stora instresse i livet är IT. Han är gamer, programmerare och utbildad IT-tekniker. På grund av detta älskar han sitt jobb. Han brinner för att visa människor hur mycket datorer och annan teknik kan förbättra deras liv. Han vet att IT är något som bara kommer bli större i framtiden och är alltid sugen på att lära sig något nytt. Han älskar att hitta nya sätt att effektivisera sitt och andras arbete med hjälp av IT och hyser särskild förtjusning för system som är enkla att använda men som ändå erbjuder en djup funktionalitet. Adams svaghet är att han kan vara lite slarvig och ibland handlar före han tänker vilket kan leda till att han ibland till exempel råkar slänga viktiga filer eller ställer till andra mindre problem. Han är däremot väldigt duktig på att planera och lyckas alltid vara klar med sina arbetsuppgifter i tid, på grund av detta gillar han system som ger han mycket kontroll och som han kan använda för att planera sin arbetstid. 
+
+
+## Scenarios
+
+**Generell ärendehantering för användare**
+Elvis har suttit och grejat i BIOS på sin dator. Nästa dag möts han av en blåskärm så fort han startar datorn. Han vet inte hur han ska lösa problemet och vill skicka in ett ärende till IT-Support. Han går in på Helpdesken, loggar in och väljer "Registrera nytt ärende". Han väljer kategorin Dator och ger en utförlig beskrivning på hur felet uppkom. Han väljer att han inte vill få mail om när ärendet arbetas på eller uppdateras och kommer då endast få mail om att det registreras och avslutas. Han får ett mail om att ärendet är registrerat. Efter ett tag undrar Elvis hur det går för hans ärende, han klickar på länken han fått i mailet och kommer in på helpdesken och sektionen "Dina ärenden". Han ser att supporten precis har börjat arbeta på hans ärende och får meddelandet att han kan vänta sig en lösning inom några dagar. Efter några dagar får han ett mail om att ärendet är avslutat och att han kan hämta sin dator. 
+
+**Uppdatera ärende**
+Stina har ett ärende hon väntar på. Plötsligt kommer hon på att hon glömt nämna en viktigt detalj. Hon loggar in på  helpdesken och visar alla sin ärenden. Hon klickar på det ärendet hon vill uppdatera och kan då se uppdateringshistoriken på det. Hon klickar på "Lägg till en uppdatering" och skriver in det hon vill meddela. Hon bifogar till och med en bild för att det ska vara extra tydligt. Efter ytterligare några dagar får hon ett tips från en kompis om hur hon ska lösa problemet. Det lyckas och hon går därför in på ärendet och markerar det för stängning. 
+
+**Användning av knowledgebasen**
+Stina har problem med sin inloggning på datorn, hon kan inte låsa upp den. Hon lånar en kompis dator och registrerar ett ärende under kategorin inloggning. Hon får då en länk till en knowledgebase som hon rekommenderas kolla på innan hon skickar in ett ärende. Hon tittar igenom, hittar sitt problem och löser det utan att skicka in ett ärende. 
+
+**Avancerad användning av knowledgebasen**
+Stina har problem med sin inloggning på datorn, hon kan inte låsa upp den. Hon lånar en kompis dator och registrerar ett ärende under kategorin inloggning. Hon får då en länk till en knowledgebase som hon rekommenderas kolla på innan hon skickar in ett ärende. Hon tittar igenom, hittar sitt problem med kan inte lösa det själv. Hon klickar då på en länk i slutet av dokumentet där det står: "Om du fortfarande inte kan lösa problemet...". Då kommer hon automatiskt till vyn för att skapa ett ärende. I vyn står redan en förklaring av hennes problem och information om att hon försökt med alternativen i knowledgebasen. Hon granskar ärendet och lägger till lite information hon tycker saknas och skickar in det. 
+
+
+**Rapportera problem för någon annan**
+Lena har en elev som har problem med sin dator som gör att han inte kan skriva ett prov. Lena behöver bedömmningsmaterial snabbt och bestämmer sig därför för att själv anmäla elevens problem så att hon kan be supporten att fixa det extra snabbt. Hon loggar in på systemet och eftersom hon är lärare ser hon altivernativt "Rapportera ett problem för en elev". Hon skriver in vem hon rapporterar problemet för och den vanliga infon. Hon väljer också att eleven ska få aviseringar via email och skickar in ärendet. 
+
+**Admins lägger till/tar bort admins**
+Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-rättigheter. 

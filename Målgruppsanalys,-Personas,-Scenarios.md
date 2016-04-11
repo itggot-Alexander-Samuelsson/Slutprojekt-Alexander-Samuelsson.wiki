@@ -74,4 +74,15 @@ Stina har problem med sin inloggning på datorn, hon kan inte låsa upp den. Hon
 Lena har en elev som har problem med sin dator som gör att han inte kan skriva ett prov. Lena behöver bedömmningsmaterial snabbt och bestämmer sig därför för att själv anmäla elevens problem så att hon kan be supporten att fixa det extra snabbt. Hon loggar in på systemet och eftersom hon är lärare ser hon altivernativt "Rapportera ett problem för en elev". Hon skriver in vem hon rapporterar problemet för och den vanliga infon. Hon väljer också att eleven ska få aviseringar via email och skickar in ärendet. 
 
 **Admins lägger till/tar bort admins**
-Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-rättigheter. 
+Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-rättigheter. Han går in sektionen "Admins" där han ser alla aktuella admins i systemet. Han klickar på lägg till admin och skriver in kollegans ITG-mail. Han klickar ja på bekräftelserutan och hans kollega är nu en Admin. Efter några dagar bestämmer han sig för att kollegan inte behöver vara admin längre. Han går in på listan över admins och ser kollegans namn, han klickar på krysset bredvid namnet och ja i bekräftelserutan. Kollegan är nu inte admin längre. 
+
+**Admins tilldelar ärenden**
+Adam har lite jobb att göra med många ärenden som väntar på han. Han går in på sektionen otilldelade ärenden och sorterar efter datum. Han tilldelar varje ärende genom en genväg i listan till sina kollegor eller sig själv. Vissa ärenden som ser mystiska ut klickar han på och kommer då in i en vy där han kan granska informationen i ärendet. När han tilldelat alla ärenden går han till listan över tilldelade ärenden och kan planera sin arbetsdag. 
+
+**Admins uppdaterar och visar ärenden**
+Adam har ett ärende han ska lösa. Han går in i listan över tilldelade ärenden och väljer det som är aktuellt. Han klickar på knappen "Aktiv" så att ett mail skickas till eleven/personalen som meddelar att deras ärende är under arbete och gör så att ärendet hamnar i listan över aktiva ärenden. Han lyckas lösa problemet och stänger därför ärendet, han bifogar text med vad han gjorde. Han går till listan över aktiva ärenden för att 
+
+Avancerat: väljer många ärenden åt gången, genväg för senaste ärendet som uppdaterats. Lägga till ett löst problem i knowledgebasen. 
+
+**Händelselogg (avancerat)**
+Adam har gjort ett misstag och raderat ett ärende som han inte borde raderat. Lyckligtvis inser han det snabbt vilket innebär att det finns kvar i händelseloggen. Han går in i händelseloggen och letar upp ändringen han gjorde. Han klickar på "Återställ ändring" och ärendet finns åter igen i systemet. 

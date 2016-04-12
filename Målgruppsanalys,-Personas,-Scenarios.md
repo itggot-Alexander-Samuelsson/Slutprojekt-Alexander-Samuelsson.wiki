@@ -57,7 +57,7 @@ Adam är 30 år gammal och IT-Ansvarig på ITG Göteborg. Han bor i en två vid 
 
 ## Scenarios
 
-**Generell ärendehantering för användare**
+**Ärendehantering för användare - Start till slut**
 Elvis har suttit och grejat i BIOS på sin dator. Nästa dag möts han av en blåskärm så fort han startar datorn. Han vet inte hur han ska lösa problemet och vill skicka in ett ärende till IT-Support. Han går in på Helpdesken, loggar in och väljer "Registrera nytt ärende". Han väljer kategorin Dator och ger en utförlig beskrivning på hur felet uppkom. Han väljer att han inte vill få mail om när ärendet arbetas på eller uppdateras och kommer då endast få mail om att det registreras och avslutas. Han får ett mail om att ärendet är registrerat. Efter ett tag undrar Elvis hur det går för hans ärende, han klickar på länken han fått i mailet och kommer in på helpdesken och sektionen "Dina ärenden". Han ser att supporten precis har börjat arbeta på hans ärende. Efter några dagar får han ett mail om att ärendet är avslutat och att han kan hämta sin dator. 
 
 **Uppdatera ärende**

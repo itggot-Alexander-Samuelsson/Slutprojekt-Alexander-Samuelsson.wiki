@@ -88,7 +88,6 @@ Adam letar efter flera gammala ärenden han löst för länge sedan eftersom det
 **Admins uppdaterar och visar ärenden**
 Adam har ett ärende han ska lösa. Han går in i listan över tilldelade ärenden och väljer det som är aktuellt. Han klickar på knappen "Aktiv" så att ett mail skickas till eleven/personalen som meddelar att deras ärende är under arbete och gör så att ärendet hamnar i listan över aktiva ärenden. Han lyckas lösa problemet och stänger därför ärendet, han bifogar text med vad han gjorde och en uppdatering skickas till ärendeshavande. _(Uppdatering av ärende sker på samma sätt som för elev eller personal, se ovan)_
 
-Avancerat: Genväg för senaste ärendet som uppdaterats. Lägga till ett löst problem i knowledgebasen. 
 
 **Händelselogg (avancerat)**
 Adam har gjort ett misstag och raderat ett ärende som han inte borde raderat. Lyckligtvis inser han det snabbt vilket innebär att det finns kvar i händelseloggen. Han går in i händelseloggen och letar upp ändringen han gjorde. Han klickar på "Återställ ändring" och ärendet finns åter igen i systemet. 
@@ -96,5 +95,5 @@ Adam har gjort ett misstag och raderat ett ärende som han inte borde raderat. L
 **Lägga till artikel i knowledgebase**
 Adam har uppmärksammat att många ärenden handlar om samma sak, nämligen vad man ska göra om man glömt ett lösenord. Han bestämmer sig för att göra en artikel i knowledgebasen. Han går in i sektionen "Knowledgebase" och klickar på "Skapa ny artikel". Han kommer till ett formulär där han kan välja en titel och en eller flera kategorier (samma som när man skapar ett ärende) samt skriva text och bifoga filer. Han skriver en utförlig förklaring av hur man får ett nytt lösenord och klickar på "spara". Artikeln läggs då till i knowledgebasen och visas när användare skapar ett ärende inom den relevanta kategorin. 
 
-**Lägga till artikel i knowledgebase Avancerat**
-Samma som ovan men med markdown istället för formulär. 
+**Avancerade funktioner som kan läggas till**
+Knowledgebase-artiklar med markdown. Kunna sätta prioritet på ett ärende som lägger det i en separat lista. Genväg för senaste ärendet som uppdaterats. Lägga till ett löst problem i knowledgebasen. 

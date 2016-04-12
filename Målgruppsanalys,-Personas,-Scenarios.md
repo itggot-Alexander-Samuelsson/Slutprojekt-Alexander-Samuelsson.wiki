@@ -58,7 +58,7 @@ Adam är 30 år gammal och IT-Ansvarig på ITG Göteborg. Han bor i en två vid 
 ## Scenarios
 
 **Generell ärendehantering för användare**
-Elvis har suttit och grejat i BIOS på sin dator. Nästa dag möts han av en blåskärm så fort han startar datorn. Han vet inte hur han ska lösa problemet och vill skicka in ett ärende till IT-Support. Han går in på Helpdesken, loggar in och väljer "Registrera nytt ärende". Han väljer kategorin Dator och ger en utförlig beskrivning på hur felet uppkom. Han väljer att han inte vill få mail om när ärendet arbetas på eller uppdateras och kommer då endast få mail om att det registreras och avslutas. Han får ett mail om att ärendet är registrerat. Efter ett tag undrar Elvis hur det går för hans ärende, han klickar på länken han fått i mailet och kommer in på helpdesken och sektionen "Dina ärenden". Han ser att supporten precis har börjat arbeta på hans ärende och får meddelandet att han kan vänta sig en lösning inom några dagar. Efter några dagar får han ett mail om att ärendet är avslutat och att han kan hämta sin dator. 
+Elvis har suttit och grejat i BIOS på sin dator. Nästa dag möts han av en blåskärm så fort han startar datorn. Han vet inte hur han ska lösa problemet och vill skicka in ett ärende till IT-Support. Han går in på Helpdesken, loggar in och väljer "Registrera nytt ärende". Han väljer kategorin Dator och ger en utförlig beskrivning på hur felet uppkom. Han väljer att han inte vill få mail om när ärendet arbetas på eller uppdateras och kommer då endast få mail om att det registreras och avslutas. Han får ett mail om att ärendet är registrerat. Efter ett tag undrar Elvis hur det går för hans ärende, han klickar på länken han fått i mailet och kommer in på helpdesken och sektionen "Dina ärenden". Han ser att supporten precis har börjat arbeta på hans ärende. Efter några dagar får han ett mail om att ärendet är avslutat och att han kan hämta sin dator. 
 
 **Uppdatera ärende**
 Stina har ett ärende hon väntar på. Plötsligt kommer hon på att hon glömt nämna en viktigt detalj. Hon loggar in på  helpdesken och visar alla sin ärenden. Hon klickar på det ärendet hon vill uppdatera och kan då se uppdateringshistoriken på det. Hon klickar på "Lägg till en uppdatering" och skriver in det hon vill meddela. Hon bifogar till och med en bild för att det ska vara extra tydligt. Efter ytterligare några dagar får hon ett tips från en kompis om hur hon ska lösa problemet. Det lyckas och hon går därför in på ärendet och markerar det för stängning. 
@@ -69,9 +69,11 @@ Stina har problem med sin inloggning på datorn, hon kan inte låsa upp den. Hon
 **Avancerad användning av knowledgebasen**
 Stina har problem med sin inloggning på datorn, hon kan inte låsa upp den. Hon lånar en kompis dator och registrerar ett ärende under kategorin inloggning. Hon får då en länk till en knowledgebase som hon rekommenderas kolla på innan hon skickar in ett ärende. Hon tittar igenom, hittar sitt problem med kan inte lösa det själv. Hon klickar då på en länk i slutet av dokumentet där det står: "Om du fortfarande inte kan lösa problemet...". Då kommer hon automatiskt till vyn för att skapa ett ärende. I vyn står redan en förklaring av hennes problem och information om att hon försökt med alternativen i knowledgebasen. Hon granskar ärendet och lägger till lite information hon tycker saknas och skickar in det. 
 
-
-**Rapportera problem för någon annan**
+**Rapportera problem för någon annan (Avancerat)**
 Lena har en elev som har problem med sin dator som gör att han inte kan skriva ett prov. Lena behöver bedömmningsmaterial snabbt och bestämmer sig därför för att själv anmäla elevens problem så att hon kan be supporten att fixa det extra snabbt. Hon loggar in på systemet och eftersom hon är lärare ser hon altivernativt "Rapportera ett problem för en elev". Hon skriver in vem hon rapporterar problemet för och den vanliga infon. Hon väljer också att eleven ska få aviseringar via email och skickar in ärendet. 
+
+**Skriva ut**
+Elvis skulle vilja ha sitt ärende utskrivit. Han visar sitt specifika ärende och klickar på knappen "Skriv ut". Han kommer till en ruta han är van att se ooch väljer rätt skrivare och skriver ut. 
 
 **Admins lägger till/tar bort admins**
 Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-rättigheter. Han går in sektionen "Admins" där han ser alla aktuella admins i systemet. Han klickar på lägg till admin och skriver in kollegans ITG-mail. Han klickar ja på bekräftelserutan och hans kollega är nu en Admin. Efter några dagar bestämmer han sig för att kollegan inte behöver vara admin längre. Han går in på listan över admins och ser kollegans namn, han klickar på krysset bredvid namnet och ja i bekräftelserutan. Kollegan är nu inte admin längre. 
@@ -79,10 +81,14 @@ Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-r
 **Admins tilldelar ärenden**
 Adam har lite jobb att göra med många ärenden som väntar på han. Han går in på sektionen otilldelade ärenden och sorterar efter datum. Han tilldelar varje ärende genom en genväg i listan till sina kollegor eller sig själv. Vissa ärenden som ser mystiska ut klickar han på och kommer då in i en vy där han kan granska informationen i ärendet. När han tilldelat alla ärenden går han till listan över tilldelade ärenden och kan planera sin arbetsdag. 
 
+**Admins visar gamla och lösta ärenden**
+Adam letar efter flera gammala ärenden han löst för länge sedan eftersom det är dags att radera dem från systemet. Han går in i sektionen ärenden och klickar på "lösta ärenden". Han kommer då till en stor lista med alla gamla ärenden som fortfarande finns kvar i systemet. Han kan nu filtrera på Elev och Datum samt söka på ett ärendenummer. Han hittar de ärenden han söker, markerar alla  och raderar dem från systemet för gott. 
+
+
 **Admins uppdaterar och visar ärenden**
 Adam har ett ärende han ska lösa. Han går in i listan över tilldelade ärenden och väljer det som är aktuellt. Han klickar på knappen "Aktiv" så att ett mail skickas till eleven/personalen som meddelar att deras ärende är under arbete och gör så att ärendet hamnar i listan över aktiva ärenden. Han lyckas lösa problemet och stänger därför ärendet, han bifogar text med vad han gjorde och en uppdatering skickas till ärendeshavande. _(Uppdatering av ärende sker på samma sätt som för elev eller personal, se ovan)_
 
-Avancerat: väljer många ärenden åt gången, genväg för senaste ärendet som uppdaterats. Lägga till ett löst problem i knowledgebasen. 
+Avancerat: Genväg för senaste ärendet som uppdaterats. Lägga till ett löst problem i knowledgebasen. 
 
 **Händelselogg (avancerat)**
 Adam har gjort ett misstag och raderat ett ärende som han inte borde raderat. Lyckligtvis inser han det snabbt vilket innebär att det finns kvar i händelseloggen. Han går in i händelseloggen och letar upp ändringen han gjorde. Han klickar på "Återställ ändring" och ärendet finns åter igen i systemet. 

@@ -95,7 +95,7 @@ Adam har lite jobb att göra med många ärenden som väntar på han. Han går i
 
 **Admins visar gamla och lösta ärenden**
 
-Adam letar efter flera gammala ärenden han löst för länge sedan eftersom det är dags att radera dem från systemet. Han går in i sektionen ärenden och klickar på "lösta ärenden". Han kommer då till en stor lista med alla gamla ärenden som fortfarande finns kvar i systemet. Han kan nu filtrera på Elev och Datum samt söka på ett ärendenummer. Han hittar de ärenden han söker, markerar alla  och raderar dem från systemet för gott. 
+Adam letar efter flera gammla ärenden han löst för länge sedan eftersom det är dags att radera dem från systemet. Han går in i sektionen ärenden och klickar på "lösta ärenden". Han kommer då till en stor lista med alla gamla ärenden som fortfarande finns kvar i systemet. Han kan nu filtrera på Elev och Datum samt söka på ett ärendenummer. Han hittar de ärenden han söker, markerar alla  och raderar dem från systemet för gott. 
 
 
 **Admins uppdaterar och visar ärenden**

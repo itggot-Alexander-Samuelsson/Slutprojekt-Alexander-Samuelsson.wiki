@@ -91,7 +91,7 @@ Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-r
 **Admins tilldelar ärenden**
 
 
-Adam har lite jobb att göra med många ärenden som väntar på han. Han går in på sektionen otilldelade ärenden och sorterar efter datum. Han tilldelar varje ärende genom en genväg i listan till sina kollegor eller sig själv. Vissa ärenden som ser mystiska ut klickar han på och kommer då in i en vy där han kan granska informationen i ärendet. När han tilldelat alla ärenden går han till listan över tilldelade ärenden och kan planera sin arbetsdag. 
+Adam har lite jobb att göra med många ärenden som väntar på han. Han går in på sektionen ärenden och filtrerar på otilldelade ärenden. Han tilldelar varje ärende genom en genväg i listan till sina kollegor eller sig själv. Vissa ärenden som ser mystiska ut klickar han på och kommer då in i en vy där han kan granska informationen i ärendet. När han tilldelat alla ärenden går han till listan över tilldelade ärenden och kan planera sin arbetsdag. 
 
 **Admins visar gamla och lösta ärenden**
 

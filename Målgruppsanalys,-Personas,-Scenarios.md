@@ -93,9 +93,16 @@ Adam är Admin på systemet. Nu vill han att hans kollega också ska få admin-r
 
 Adam har lite jobb att göra med många ärenden som väntar på han. Han går in på sektionen ärenden och filtrerar på otilldelade ärenden. Han tilldelar varje ärende genom en genväg i listan till sina kollegor eller sig själv. Vissa ärenden som ser mystiska ut klickar han på och kommer då in i en vy där han kan granska informationen i ärendet. När han tilldelat alla ärenden går han till listan över tilldelade ärenden och kan planera sin arbetsdag. 
 
-**Admins visar gamla och lösta ärenden**
+**Admins visar och tar bort gamla ärenden **
 
-Adam letar efter flera gammla ärenden han löst för länge sedan eftersom det är dags att radera dem från systemet. Han går in i sektionen ärenden och klickar på "lösta ärenden". Han kommer då till en stor lista med alla gamla ärenden som fortfarande finns kvar i systemet. Han kan nu filtrera på Elev och Datum samt söka på ett ärendenummer. Han hittar de ärenden han söker, markerar alla  och raderar dem från systemet för gott. 
+Adam letar efter flera gamla ärenden han löst för länge sedan eftersom det är dags att radera dem från systemet. Han går in i sektionen ärenden och klickar på "lösta ärenden". Han kommer då till en stor lista med alla gamla ärenden som fortfarande finns kvar i systemet. Han kan nu filtrera på Elev och Datum samt söka på ett ärendenummer. Han hittar de ärenden han söker, markerar alla  och raderar dem från systemet för gott. 
+
+**Admins tar bort elever/lärare som inte längre går i skolan**
+
+Adam behöver ta bort elever och lärare som inte längre går på skolan från systemet. Han går in på sektionen användare och filtrerar elever på datumet de är tillagda, de elever som inte längre går på skolan tar han bort.
+
+**Avancerat**
+Systemet håller automatiskt koll på vilka elever som går ut genom att be dom skriva in sin klass när de loggar in. När de inte längre går på skolan ges de en notis som säger att de bör bli borttagna. För lärare måste det göras manuellt eftersom de slutar lite mer oregelbundet
 
 
 **Admins uppdaterar och visar ärenden**
